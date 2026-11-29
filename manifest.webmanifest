@@ -1,10 +1,11 @@
 {
   "name": "Magische Plusreise",
   "short_name": "Plusreise",
+  "description": "Adaptive Plus-Lernapp mit Sammelwelt",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f8eaff",
-  "theme_color": "#8b5cf6",
+  "theme_color": "#a855f7",
   "lang": "de",
   "icons": [
     {

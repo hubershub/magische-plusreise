@@ -1,6 +1,5 @@
-Magische Plusreise V2.2
+Magische Plusreise V3.0
 
-Fix fuer: Uncaught SyntaxError: Unexpected token ',' in app.js.
-Die 20 Belohnungen sind jetzt gueltige JavaScript-Objekte statt fehleranfaelliger Tuple-Syntax.
+Neu: adaptive Wiederholung falscher Aufgaben, Sammelwelt mit 20 Schätzen, Auswahl zwischen drei Lösungsvorschlägen und eigener Zahleneingabe, neue märchenhafte Musik.
 
-GitHub: Alle Dateien ins bestehende Repository hochladen und ersetzen. Committen, Pages-Deploy abwarten. Danach muss VERSION 2.2 sichtbar sein. Bei altem Cache einmal Strg+F5 oder privates Fenster verwenden.
+Update: alle 8 Dateien in GitHub ersetzen, committen, Pages-Deployment abwarten, dann Strg+F5. Oben muss VERSION 3.0 stehen.
